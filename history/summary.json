@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.speakupconference.com.ico",
     "slug": "speak-up-conference-com",
     "status": "degraded",
-    "uptime": "99.10%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "99.21%",
-    "uptimeMonth": "93.82%",
-    "uptimeYear": "97.20%",
+    "uptime": "99.09%",
+    "uptimeDay": "90.15%",
+    "uptimeWeek": "97.81%",
+    "uptimeMonth": "93.50%",
+    "uptimeYear": "97.18%",
     "time": 4179,
     "timeDay": 17938,
     "timeWeek": 5410,
@@ -100,7 +100,7 @@
       "2026-11-22": 401,
       "2026-11-24": 374,
       "2026-11-25": 79,
-      "2026-12-01": 0
+      "2026-12-01": 142
     }
   },
   {
