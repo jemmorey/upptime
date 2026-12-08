@@ -4,17 +4,17 @@
     "url": "https://www.speakupconference.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.speakupconference.com.ico",
     "slug": "speak-up-conference-com",
-    "status": "degraded",
-    "uptime": "98.93%",
-    "uptimeDay": "94.53%",
-    "uptimeWeek": "67.42%",
-    "uptimeMonth": "86.32%",
-    "uptimeYear": "96.65%",
+    "status": "up",
+    "uptime": "98.88%",
+    "uptimeDay": "44.06%",
+    "uptimeWeek": "59.43%",
+    "uptimeMonth": "84.49%",
+    "uptimeYear": "96.49%",
     "time": 4218,
-    "timeDay": 4829,
-    "timeWeek": 6474,
-    "timeMonth": 4562,
-    "timeYear": 4185,
+    "timeDay": 5039,
+    "timeWeek": 6351,
+    "timeMonth": 4569,
+    "timeYear": 4193,
     "dailyMinutesDown": {
       "2026-03-13": 801,
       "2026-03-12": 41,
@@ -101,7 +101,8 @@
       "2026-12-03": 545,
       "2026-12-04": 408,
       "2026-12-06": 497,
-      "2026-12-07": 0
+      "2026-12-08": 1,
+      "2026-12-07": 804
     }
   },
   {
@@ -119,7 +120,7 @@
     "timeDay": 2054,
     "timeWeek": 3158,
     "timeMonth": 2778,
-    "timeYear": 3079,
+    "timeYear": 3077,
     "dailyMinutesDown": {
       "2026-01-21": 71,
       "2026-02-03": 47,
@@ -226,7 +227,7 @@
     "timeDay": 630,
     "timeWeek": 398,
     "timeMonth": 347,
-    "timeYear": 1406,
+    "timeYear": 1396,
     "dailyMinutesDown": {
       "2025-12-29": 90,
       "2026-01-02": 21,
@@ -326,7 +327,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.speakupministries.com.ico",
     "slug": "speak-up-ministries-com",
     "status": "up",
-    "uptime": "99.06%",
+    "uptime": "99.07%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "96.36%",
@@ -444,7 +445,7 @@
     "timeDay": 534,
     "timeWeek": 484,
     "timeMonth": 403,
-    "timeYear": 410,
+    "timeYear": 411,
     "dailyMinutesDown": {
       "2025-12-13": 59,
       "2025-12-16": 122,
