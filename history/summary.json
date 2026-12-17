@@ -5,14 +5,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.speakupconference.com.ico",
     "slug": "speak-up-conference-com",
     "status": "degraded",
-    "uptime": "98.50%",
+    "uptime": "98.48%",
     "uptimeDay": "40.32%",
-    "uptimeWeek": "38.58%",
-    "uptimeMonth": "68.02%",
-    "uptimeYear": "95.28%",
+    "uptimeWeek": "37.35%",
+    "uptimeMonth": "67.28%",
+    "uptimeYear": "95.22%",
     "time": 4132,
     "timeDay": 12057,
-    "timeWeek": 7246,
+    "timeWeek": 7450,
     "timeMonth": 5385,
     "timeYear": 4309,
     "dailyMinutesDown": {
@@ -104,9 +104,10 @@
       "2026-12-13": 128,
       "2026-12-12": 1440,
       "2026-12-11": 728,
-      "2026-12-16": 602,
+      "2026-12-16": 860,
       "2026-12-15": 1440,
-      "2026-12-14": 1062
+      "2026-12-14": 1062,
+      "2026-12-17": 67
     }
   },
   {
@@ -114,17 +115,17 @@
     "url": "https://www.speakupforhope.org",
     "icon": "https://icons.duckduckgo.com/ip3/www.speakupforhope.org.ico",
     "slug": "speak-up-for-hope-org",
-    "status": "degraded",
-    "uptime": "99.01%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.09%",
-    "uptimeMonth": "96.04%",
-    "uptimeYear": "96.86%",
-    "time": 3103,
-    "timeDay": 4173,
-    "timeWeek": 3650,
-    "timeMonth": 2990,
-    "timeYear": 3078,
+    "status": "up",
+    "uptime": "98.99%",
+    "uptimeDay": "77.46%",
+    "uptimeWeek": "95.88%",
+    "uptimeMonth": "95.30%",
+    "uptimeYear": "96.80%",
+    "time": 3104,
+    "timeDay": 4278,
+    "timeWeek": 3743,
+    "timeMonth": 3035,
+    "timeYear": 3085,
     "dailyMinutesDown": {
       "2026-02-03": 47,
       "2026-02-05": 159,
@@ -214,7 +215,8 @@
       "2026-11-24": 369,
       "2026-11-25": 74,
       "2026-12-12": 90,
-      "2026-12-16": 1
+      "2026-12-17": 67,
+      "2026-12-16": 258
     }
   },
   {
@@ -232,7 +234,7 @@
     "timeDay": 500,
     "timeWeek": 304,
     "timeMonth": 338,
-    "timeYear": 1299,
+    "timeYear": 1296,
     "dailyMinutesDown": {
       "2026-01-02": 21,
       "2026-01-03": 37,
