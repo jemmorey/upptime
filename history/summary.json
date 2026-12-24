@@ -7,8 +7,8 @@
     "status": "up",
     "uptime": "98.02%",
     "uptimeDay": "69.72%",
-    "uptimeWeek": "20.76%",
-    "uptimeMonth": "53.90%",
+    "uptimeWeek": "21.64%",
+    "uptimeMonth": "54.10%",
     "uptimeYear": "93.73%",
     "time": 4252,
     "timeDay": 4925,
@@ -121,7 +121,7 @@
     "uptime": "98.94%",
     "uptimeDay": "98.88%",
     "uptimeWeek": "87.90%",
-    "uptimeMonth": "95.62%",
+    "uptimeMonth": "95.82%",
     "uptimeYear": "96.63%",
     "time": 3129,
     "timeDay": 4606,
@@ -230,9 +230,9 @@
     "slug": "carol-kent-org",
     "status": "up",
     "uptime": "99.03%",
-    "uptimeDay": "99.22%",
-    "uptimeWeek": "92.31%",
-    "uptimeMonth": "97.40%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "92.42%",
+    "uptimeMonth": "97.63%",
     "uptimeYear": "96.94%",
     "time": 1422,
     "timeDay": 118,
@@ -240,6 +240,7 @@
     "timeMonth": 350,
     "timeYear": 1225,
     "dailyMinutesDown": {
+      "2026-01-05": 23,
       "2026-01-12": 33,
       "2026-01-14": 33,
       "2026-01-18": 16,
@@ -330,8 +331,7 @@
       "2026-12-18": 113,
       "2026-12-17": 53,
       "2026-12-22": 418,
-      "2026-12-23": 180,
-      "2026-12-24": 11
+      "2026-12-23": 180
     }
   },
   {
@@ -341,9 +341,9 @@
     "slug": "speak-up-ministries-com",
     "status": "up",
     "uptime": "99.04%",
-    "uptimeDay": "99.55%",
-    "uptimeWeek": "92.50%",
-    "uptimeMonth": "97.46%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "92.56%",
+    "uptimeMonth": "97.68%",
     "uptimeYear": "96.96%",
     "time": 2454,
     "timeDay": 2779,
@@ -351,7 +351,7 @@
     "timeMonth": 2910,
     "timeYear": 2478,
     "dailyMinutesDown": {
-      "2025-12-25": 24,
+      "2025-12-25": 41,
       "2025-12-28": 40,
       "2025-12-29": 89,
       "2026-01-05": 86,
@@ -441,8 +441,7 @@
       "2026-12-18": 113,
       "2026-12-17": 48,
       "2026-12-22": 408,
-      "2026-12-23": 180,
-      "2026-12-24": 7
+      "2026-12-23": 180
     }
   },
   {
@@ -452,9 +451,9 @@
     "slug": "speak-up-speaker-services-com",
     "status": "up",
     "uptime": "99.05%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "92.69%",
-    "uptimeMonth": "97.53%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "92.71%",
+    "uptimeMonth": "97.74%",
     "uptimeYear": "97.01%",
     "time": 408,
     "timeDay": 355,
@@ -547,8 +546,7 @@
       "2026-12-18": 113,
       "2026-12-17": 43,
       "2026-12-22": 399,
-      "2026-12-23": 180,
-      "2026-12-24": 2
+      "2026-12-23": 180
     }
   }
 ]
